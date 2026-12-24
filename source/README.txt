@@ -1,0 +1,1 @@
+Source text for the standalone site. The media files (5 mp4, 13 jpg) and the two woff2 fonts are already inside ../docs/assets; copy them back into src/media, src/photos and src/fonts before running `npm install && npm run build` again. The same source also lives in the Files revision filerevision-01MA5NZA5ZDKMMBXXMZF462QTB.
