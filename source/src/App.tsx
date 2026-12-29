@@ -397,8 +397,8 @@ export function App() {
 
             <section className="site-section">
                 <p className="site-label" data-reveal>Price</p>
-                <h2 className="site-heading" data-reveal style={stagger(1)}>Work starts at $65.</h2>
-                <p className="site-note" data-reveal style={stagger(2)}>The scope sets the final price. Send me the brief and I quote it in one message.</p>
+                <h2 className="site-heading" data-reveal style={stagger(1)}>Work starts at $150.</h2>
+                <p className="site-note" data-reveal style={stagger(2)}>That is a short AI video ad. Longer or more complex work costs more, so send me the brief and I quote it in one message.</p>
             </section>
 
             <section className="site-contact" id="site-contact">
